@@ -1,0 +1,30 @@
+method: random
+metric:
+    name: val_f1
+    goal: maximize
+
+parameters:
+    seed: 
+        value: 1
+    epochs:
+        value: 150
+    learning_rate:
+        value: 0.001
+        # min: 0.0005
+        # max: 0.05  
+        # distribution: log_uniform_values
+    batch_size:
+        value: 128
+    input_dim:
+        value: 19
+    hidden_dim:
+        values: [64, 128, 256, 512]
+    num_layers:
+        values: [1, 2, 3]
+    dropout:
+        values: [0.1, 0.3, 0.5]
+    optimizer:
+        value: "adam"
+        # values: ["adam", "sgd"]
+
+    
